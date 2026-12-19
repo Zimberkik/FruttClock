@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@drawable/widget_bg"
+    android:padding="8dp"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/timeFixed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:00"
+        android:textColor="#FFFFFFFF"
+        android:textSize="24sp"
+        android:includeFontPadding="false" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end"
+        android:paddingStart="10dp">
+
+        <TextView
+            android:id="@+id/labelFixed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="КРАСНОЯРСК"
+            android:letterSpacing="0.1"
+            android:textColor="#B3FFFFFF"
+            android:textSize="9sp" />
+
+        <TextView
+            android:id="@+id/bottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="UTC+7 · +4 ч"
+            android:textColor="#FF7CFFB2"
+            android:textSize="9sp"
+            android:layout_marginTop="1dp" />
+    </LinearLayout>
+</LinearLayout>
